@@ -8,6 +8,10 @@
 
 http://www.slideshare.net/shinobuokano7/android-framework-code-reading-1-49978181
 
+## まったりAndroid Framework Code Reading #1 ブログエントリー
+
+http://hack-it-iron.hatenablog.com/entry/2015/07/06/120014
+
 ## 読んだコードと成果のまとめ
 
 追加でまとめを書いた！という方は、[@operandoOS](https://twitter.com/operandoOS)までご連絡いただければ、追記致します。
