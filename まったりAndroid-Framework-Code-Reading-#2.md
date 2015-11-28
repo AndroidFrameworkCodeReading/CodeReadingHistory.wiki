@@ -25,7 +25,7 @@ http://www.slideshare.net/shinobuokano7/android-framework-code-reading
 参加者 | 読んだコード・機能 | 成果
 ---|---|---
 firewood | home画面のソース | [Android Framework Code Reading #2 参加記](http://qiita.com/hotpepsi/items/d1cd7c8e26b2d670cd27)
-ken5scal | sandbox周り | /docs/source.android.com/src/devices/tech/security/overview/ から読むとよさ気
+ken5scal | sandbox周り | /docs/source.android.com/src/devices/tech/security/overview/ から読むとよさ気。https://source.android.com/security/index.html ← これかな？？
 chai3 | logcat周り | 
 abechws | DirectShare周り | 
 yshrsmz | WindowManager | [WindowManagerImpl](http://tools.oesf.biz/android-6.0.0_r1.0/xref/frameworks/base/core/java/android/view/WindowManagerImpl.java)と[WindowManagerGlobal](http://tools.oesf.biz/android-6.0.0_r1.0/xref/frameworks/base/core/java/android/view/WindowManagerGlobal.java)あたり読むといい
