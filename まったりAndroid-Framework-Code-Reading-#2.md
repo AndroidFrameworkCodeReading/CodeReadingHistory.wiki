@@ -4,6 +4,10 @@
 
 2015/11/26 (木)
 
+## まったりAndroid Framework Code Reading #2 主催者まとめブログエントリー
+
+http://hack-it-iron.hatenablog.com/entry/2015/11/28/185529
+
 ## まったりAndroid Framework Code Reading #2 概要資料
 
 http://www.slideshare.net/shinobuokano7/android-framework-code-reading-2
