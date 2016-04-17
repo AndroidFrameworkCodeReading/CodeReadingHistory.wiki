@@ -35,3 +35,4 @@ http://www.slideshare.net/shinobuokano7/android-framework-code-reading-ver-11
 dagezi | Instrumentation Testについて | [Instrumentationを読んでみた](https://gist.github.com/anonymous/d301e981d575e7321ea8b7997e070afb)
 r21nomi | ActivityTransitionについて | [Reading the code for android framework related to ActivityTransition](https://gist.github.com/r21nomi/cf396565bd5acab5a14c643770b7a829)
 atsushieno | Data Bindingについて | [DataBinding読みかけ](https://gist.github.com/atsushieno/a9b057fb6bcdcd4acfa4dde1c7d3f3e2)
+Norikazu Miyazaki | 通知周り | 
