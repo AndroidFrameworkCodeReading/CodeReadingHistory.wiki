@@ -4,10 +4,6 @@
 
 2016/04/07 （木）
 
-## まったりAndroid Framework Code Reading #3 主催者まとめブログエントリー
-
-http://hack-it-iron.hatenablog.com/entry/2015/11/28/185529
-
 ## まったりAndroid Framework Code Reading #3 概要資料
 
 http://www.slideshare.net/shinobuokano7/android-framework-code-reading-3
