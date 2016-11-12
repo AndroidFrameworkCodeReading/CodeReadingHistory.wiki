@@ -31,3 +31,6 @@ https://twitter.com/hashtag/m_android_fcr?f=tweets&vertical=default&src=hash
 @new_runnable | ViewのAttributeの適応される順番 | [ViewのAttributeの適応する順番について 途中まで](https://gist.github.com/takahirom/f297b04e54e2712f3aed0ab605ff233a)
 @atsushieno | | 
 @muumuumuumuu | AppCompatActivityのToolbarのlocale周り | 
+@hashikell | Picture-in-picture周りとMulti-Window周り | [Multi-Windowのソースコードリーディング…途中](https://gist.github.com/hashikell/f7f6df2d61b3b3583fe0e08a51cec3da)
+@ha_hagawa | LinearLayout周り |
+@norikakip ||
