@@ -28,8 +28,6 @@ https://twitter.com/hashtag/m_android_fcr?f=tweets&vertical=default&src=hash
 ---|---|---
 @wakwak3125 | LocaleList周り |  |
 @seto_hi | ContextMenu周り | [Android Nで変わったContextMenuまわり](https://gist.github.com/hiroyuki-seto/c782cf30a9899f84e56559daf492b4fc)
-@new_runnable | ViewのAttributeの適応される順番 | [ViewのAttributeの適応する順番について 途中まで
-Raw
-](https://gist.github.com/takahirom/f297b04e54e2712f3aed0ab605ff233a)
+@new_runnable | ViewのAttributeの適応される順番 | [ViewのAttributeの適応する順番について 途中まで](https://gist.github.com/takahirom/f297b04e54e2712f3aed0ab605ff233a)
 @atsushieno | | 
 @muumuumuumuu | AppCompatActivityのToolbarのlocale周り | 
