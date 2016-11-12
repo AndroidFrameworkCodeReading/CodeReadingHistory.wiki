@@ -4,13 +4,17 @@
 
 2016/11/10 (木)
 
-## まったりAndroid Framework Code Reading #3 概要資料
+## まったりAndroid Framework Code Reading #4 概要資料
 
 http://www.slideshare.net/shinobuokano7/android-framework-code-reading-4
 
 ## Android Framework Code Readingのしおり ver 1.2
 
 http://www.slideshare.net/shinobuokano7/android-framework-code-reading-ver-12
+
+## Twitter ハッシュタグ
+
+https://twitter.com/hashtag/m_android_fcr?f=tweets&vertical=default&src=hash
 
 ## 読んだコードと成果のまとめ
 
@@ -22,4 +26,10 @@ http://www.slideshare.net/shinobuokano7/android-framework-code-reading-ver-12
 
 参加者 | 読んだコード・機能 | 成果
 ---|---|---
-|||
+@wakwak3125 | LocaleList周り |  |
+@seto_hi | ContextMenu周り | [Android Nで変わったContextMenuまわり](https://gist.github.com/hiroyuki-seto/c782cf30a9899f84e56559daf492b4fc)
+@new_runnable | ViewのAttributeの適応される順番 | [ViewのAttributeの適応する順番について 途中まで
+Raw
+](https://gist.github.com/takahirom/f297b04e54e2712f3aed0ab605ff233a)
+@atsushieno | | 
+@muumuumuumuu | AppCompatActivityのToolbarのlocale周り | 
