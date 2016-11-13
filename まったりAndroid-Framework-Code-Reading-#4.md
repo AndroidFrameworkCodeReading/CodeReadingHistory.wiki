@@ -34,3 +34,4 @@ https://twitter.com/hashtag/m_android_fcr?f=tweets&vertical=default&src=hash
 @hashikell | Picture-in-picture周りとMulti-Window周り | [Multi-Windowのソースコードリーディング…途中](https://gist.github.com/hashikell/f7f6df2d61b3b3583fe0e08a51cec3da)
 @ha_hagawa | LinearLayout周り |
 @norikakip ||
+@operandoOS | NのJobScheduler周り | [JobScheduler Code Reading](https://github.com/operando/JobScheduler-Code-Reading/tree/android_n_7.0)
