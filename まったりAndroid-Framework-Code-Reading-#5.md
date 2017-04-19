@@ -26,4 +26,14 @@ https://twitter.com/hashtag/m_android_fcr?f=tweets&vertical=default&src=hash
 
 参加者 | 読んだコード・機能 | 成果
 ---|---|---
+@muumuumuumuu | BottomNavigationViewのコード読んでみた | http://muumuutech.hatenablog.com/entry/2017/04/15/161806
+@akihito104 | VideoViewとその周辺のコードを読んだり調査した #m_android_fcr | http://akihito104.hatenablog.com/entry/2017/04/15/142512
+@fushiroyama | AsycTaskLoaderとかLoaderManagerのコード |
+@mokelab | VectorDrawable |
+@shunsugai | Androidを支える技術Ⅱを読む | http://qiita.com/shunsugai@github/items/86fb8a0b9416d058485b
 @operandoOS | N(7.1.1)のJobScheduler周り | [JobScheduler Code Reading](https://github.com/operando/JobScheduler-Code-Reading)
+
+## 書籍
+
+* [Androidを支える技術〈Ⅰ〉──60fpsを達成するモダンなGUIシステム](http://gihyo.jp/book/2017/978-4-7741-8759-4)
+* [Androidを支える技術〈Ⅱ〉──真のマルチタスクに挑んだモバイルOSの心臓部](http://gihyo.jp/book/2017/978-4-7741-8861-4)
